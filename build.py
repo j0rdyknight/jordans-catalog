@@ -70,6 +70,6 @@ if failed:
 
 dump = lambda v: json.dumps(v, separators=(",", ":"), ensure_ascii=False).encode()
 files = {f"apps/{t}.json": write(f"apps/{t}.json", dump(e)) for t, e in apps.items()}
-files["index.json"] = write("index.json", dump({"apps": list(apps.values())}))
-files["versions.json"] = write("versions.json", dump({"apps": {t: {"content_version": e.get("content_version", "")} for t, e in apps.items()}}))
-write("manifest.json", dump({"sequence": int(time.time()), "files": files}))
+files["index.json"] = write("index.json", dump({"schema": 3, "apps": list(apps.values())}))
+files["versions.json"] = write("versions.json", dump({"schema": 3, "apps": {t: {"content_version": e.get("content_version", "")} for t, e in apps.items()}}))
+write("manifest.json", dump({"schema": 3, "sequence": int(time.time()), "commit": os.environ.get("GITHUB_SHA", "local"), "files": files}))
