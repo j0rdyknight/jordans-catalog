@@ -1,3 +1,3 @@
 [
-  {"repo": "TheRealRetro/mupen64plus-ps5", "name": "Mupen64Plus PS5", "category": "emulators", "description": "Nintendo 64 emulator for PS5. No games included."},{"repo": "Swordpdf/PS5SX3", "name": "PS5SX3 PS3", "category": "emulators", "description": "Unofficial port of the RPCS3 PS3 emulator to a jailbroken PS5 (work in progress). Not affiliated with RPCS3 or Sony."}
+  {"repo": "TheRealRetro/mupen64plus-ps5", "name": "Mupen64Plus PS5", "category": "emulators", "description": "Nintendo 64 emulator for PS5. No games included."}, {"repo": "Swordpdf/PS5SX3", "name": "PS5SX3 PS3", "category": "emulators", "description": "Unofficial port of the RPCS3 PS3 emulator to a jailbroken PS5 (work in progress). Not affiliated with RPCS3 or Sony."}
 ]
