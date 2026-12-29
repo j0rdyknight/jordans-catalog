@@ -1,2 +1,3 @@
 [
-  {"repo": "TheRealRetro/mupen64plus-ps5", "name": "Mupen64Plus PS5", "category": "emulators", "description": "Nintendo 64 emulator for PS5. No games included.",{"repo": "Swordpdf/PS5SX3", "match": "PS5SX3-1.0.zip"}
+  {"repo": "TheRealRetro/mupen64plus-ps5", "name": "Mupen64Plus PS5", "category": "emulators", "description": "Nintendo 64 emulator for PS5. No games included.", {"repo": "Swordpdf/PS5SX3", "match": "PS5SX3-1.0.zip"}
+]
